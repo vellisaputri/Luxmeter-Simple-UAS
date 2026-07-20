@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna saat menu dipilih (Kuning Matahari) -->
+    <item android:color="#FFCA28" android:state_checked="true" />
+    <!-- Warna saat menu tidak dipilih (Abu-abu Redup) -->
+    <item android:color="#6A6F7D" />
+</selector>
