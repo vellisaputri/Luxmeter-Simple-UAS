@@ -1,8 +1,8 @@
 # Proyek Akhir Aplikasi Luxmeter Berbasis Android Menggunakan SQLite
 
 ### 📝 Identitas Mahasiswa
-* **Nama**: Velli Saputri
-* **NIM**: [Isi NIM Kamu di Sini]
+* **Nama**: Go, Vellisa Berliana Putri
+* **NIM**: 24.01.53.0006
 * **Program Studi**: Teknik Informatika
 
 ---
